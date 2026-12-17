@@ -1,0 +1,59 @@
+\documentclass[12pt,a4paper]{article}
+\newif\ifclassic
+\classicfalse
+\input{style.tex}
+\definecolor{accent}{HTML}{203E60}
+\definecolor{pale}{HTML}{EDF2F7}
+\definecolor{linecolor}{HTML}{B8C6D3}
+\definecolor{bar}{HTML}{203E60}
+\begin{document}
+\input{title.tex}
+\rmfamily\raggedright\fontsize{12.5}{16}\selectfont
+\pageheading{Устав проекта «KEYBUILD»}{Интернет-магазин кастомных клавиатур с~онлайн-конструктором}
+\partheading{1. Основание и~цель проекта}
+\bodytext{Покупателю подходит клавиатура формата 80\%, но он хочет заменить переключатели. По~карточке готовой модели трудно определить, сколько будет стоить такой комплект. При переносе списка деталей в~заявку вручную легко ошибиться.}
+\bodytext{\textbf{Цель проекта}~— создать прототип интернет-магазина, где можно выбрать готовую модель или собрать клавиатуру из~отдельных компонентов, узнать итоговую стоимость и~отправить заявку без повторного ввода данных.}
+\partheading{2. Состав и~границы продукта}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.72\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Часть продукта} & \theadcell{Возможности покупателя} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Каталог} & Открыть карточку готовой механической клавиатуры и~выбрать модель по~характеристикам. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Учётная запись} & Зарегистрироваться и~войти в~магазин с~указанными при регистрации данными. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Конструктор} & Выбрать формат 60\%, 80\% или 100\%, переключатели и~кейкапы. При замене компонента увидеть новую итоговую стоимость. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Заявка на~сборку} & Проверить выбранные позиции, отправить заявку и~получить подтверждение о~её регистрации. \\[3pt]\hline
+\end{tabular}\gridend
+\bodytext{\textbf{За рамками проекта}~— приём платежей, закупка комплектующих, физическая сборка и~доставка клавиатур. Прототип работает на~демонстрационных данных.}
+\partheading{3. Участники и~полномочия}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.32\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.68\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Участник} & \theadcell{Ответственность и~интересы} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Руководитель проекта и~разработчик} & Планирует работы, выбирает средства разработки, реализует и~проверяет прототип. Согласует изменение срока или состава работ с~преподавателем. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Преподаватель} & Согласует границы проекта, проверяет прототип на~демонстрации и~сообщает о~замечаниях. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Покупатель} & Выбирает модель или комплект деталей. Ожидает, что в~заявку попадёт именно показанная на~экране сборка. \\[3pt]\hline
+\end{tabular}\gridend
+\newpage
+\rmfamily\raggedright\fontsize{12.5}{16}\selectfont
+\pageheading{Укрупнённый план проекта}{Приложение к~уставу проекта «KEYBUILD»}
+\partheading{4. Сроки и~контрольные точки}
+\bodytext{Плановый срок~— четыре недели с~момента согласования устава. Результат каждого этапа представляет руководитель проекта.}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.19\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.53\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Срок} & \theadcell{Этап} & \theadcell{Результат к~концу недели} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{1-я неделя} & Проектирование & Готовы макеты трёх экранов и~тестовый каталог с~ценами комплектующих. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{2-я неделя} & Витрина магазина & Можно зарегистрироваться, войти в~магазин и~выбрать готовую модель из~каталога. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{3-я неделя} & Конструктор & Доступны три формата. При замене переключателей или кейкапов обновляется цена комплекта. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{4-я неделя} & Приёмка & Заявка сохраняет выбранный комплект. Оба сценария проверены и~готовы к~показу. \\[3pt]\hline
+\end{tabular}\gridend
+\partheading{5. Ресурсы и~ограничения}
+\bodytext{Для~работы нужны компьютер, среда разработки, браузер и~тестовая база товаров с~ценами комплектующих. Бюджет проекта согласуется отдельно.}
+\partheading{6. Риски и~меры предупреждения}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.42\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.58\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Риск} & \theadcell{Действие руководителя проекта} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Набор кейкапов не~подходит к~выбранному формату.} & Заранее проверить состав тестовых комплектов для~каждого из~трёх форматов. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{В~заявке может остаться прежняя деталь или её цена.} & Формировать сводку и~заявку из~одной конфигурации. Перед показом сверить сохранённые данные с~экраном. \\[3pt]\hline
+\end{tabular}\gridend
+\partheading{7. Связь и~порядок приёмки}
+\bodytext{Раз в~неделю руководитель отправляет преподавателю отчёт по~электронной почте. Изменения требований и~сроков вносит в~план после письменного согласования.}
+\bodytext{\textbf{Условия приёмки.} Преподаватель проверяет два сценария. В~первом пользователь регистрируется, входит в~магазин и~выбирает готовую модель. Во втором он меняет детали, сверяет итог с~ценами каталога и~отправляет заявку. Для~всех трёх форматов состав и~цена в~заявке должны совпасть с~данными конструктора.}
+\end{document}

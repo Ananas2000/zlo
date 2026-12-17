@@ -1,5 +1,18 @@
 # zlo
 
+## Устав проекта KEYBUILD
+
+Интернет-магазин кастомных клавиатур с онлайн-конструктором. [Четыре варианта с титульными листами и ссылки на образцы](charters/keybuild/README.md).
+
+| Вариант | Материалы |
+|---|---|
+| Устав с приложением по форме Projectimo | [PDF](charters/keybuild/01-projectimo.pdf) · [Word](charters/keybuild/01-projectimo.docx) |
+| Краткий устав по форме PMCLUB | [PDF](charters/keybuild/02-pmclub.pdf) · [Word](charters/keybuild/02-pmclub.docx) |
+| Классический устав | [Текст](charters/keybuild/text/03-classic.md) · [Word](charters/keybuild/03-classic.docx) · [TeX](charters/keybuild/tex/03-classic.tex) |
+| Устав с планом двух итераций | [Текст](charters/keybuild/text/04-iterations.md) · [TeX](charters/keybuild/tex/04-iterations.tex) |
+
+## Протоколы лекции о проектной документации
+
 Материалы по видеозаписи лекции Антона Мельникова от **6 ноября 2026 года**. Тема: документация в ИТ-проекте. Продолжительность записи — **01:27:19**.
 
 ## Протоколы по российским образцам
