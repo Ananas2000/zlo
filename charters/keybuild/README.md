@@ -13,6 +13,8 @@
 
 ## Источники
 
+[Расшифровка фрагментов лекции об уставе проекта](../../protocols/2026-11-06/ustav-melnikov.txt) — 02:08–03:09 и 40:17–45:13. В конце файла приведён текст слайда.
+
 **01. И. А. Султанов, Projectimo.** [Содержание устава проекта](https://projectimo.ru/planirovanie-proekta/ustav-proekta.html#i-2). Из [формы устава](https://projectimo.ru/wp-content/uploads/2016/05/ustav-investicionnogo-proekta.jpg) взяты разделы о продукте, участниках и ограничениях. Из [приложения](https://projectimo.ru/wp-content/uploads/2016/05/prilozhenie-k-ustavu-proekta.jpg) — укрупнённый план, ресурсы и отчётность.
 
 **02. Д. Ильенков, PMCLUB.** [«Всё начинается с него: как составить Резюме, Устав или Паспорт проекта»](https://pmclub.pro/articles/kak-sostavit-rezyume-ustav-ili-pasport-proekta/). В статье разобран пример конференции для дизайнеров. В [шаблоне P3.express из статьи](https://docs.google.com/document/d/1nTBEH5lzkm7oi5v3uQKvCh-xZ0MnfmMi/edit?usp=sharing) пять разделов. Для KEYBUILD в них отражены содержание, польза, сроки, требования к качеству и участники.
