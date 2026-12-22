@@ -1,0 +1,31 @@
+\usepackage[margin=2cm,left=3cm,right=1.5cm,footskip=1.05cm]{geometry}
+\usepackage{fontspec}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{hyperref}
+\hypersetup{hidelinks,pdftitle={Расчёт проекта «KEYBUILD»}}
+\IfFontExistsTF{Liberation Serif}{\setmainfont{Liberation Serif}}{%
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{CMU Serif}}}
+\IfFontExistsTF{Liberation Sans}{\setsansfont{Liberation Sans}}{%
+  \IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{CMU Sans Serif}}}
+\IfFontExistsTF{CMU Serif}{\newfontfamily\coverfont{CMU Serif}}{\newcommand{\coverfont}{\rmfamily}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{3.2pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\newcommand{\pageheading}[2]{%
+  {\ifclassic\centering\else\raggedright\sffamily\fi
+   \color{accent}\bfseries\fontsize{17}{21}\selectfont #1\par}
+  \vspace{2pt}
+  {\ifclassic\centering\itshape\fi\fontsize{11}{14}\selectfont #2\par}
+  \ifclassic\else\vspace{4pt}{\color{accent}\hrule height 1pt}\fi\vspace{5pt}}
+\newcommand{\partheading}[1]{%
+  \par\vspace{6pt}{\ifclassic\else\sffamily\fi
+  \color{accent}\bfseries\fontsize{13}{16}\selectfont #1\par}\nobreak\vspace{4pt}}
+\newcommand{\bodytext}[1]{{\ifclassic\hspace*{0.9cm}\fi#1\par}\vspace{4pt}}
+\newcommand{\theadcell}[1]{{\leavevmode\fontsize{9.5}{11}\selectfont\bfseries\ifclassic\else\sffamily\color{white}\fi #1}}
+\newcommand{\labelcell}[1]{{\leavevmode\color{accent}\bfseries #1}}
+\newcommand{\gridstart}{\par\begingroup\fontsize{11}{13}\selectfont
+  \arrayrulecolor{linecolor}\renewcommand{\arraystretch}{1.04}\setlength{\extrarowheight}{2.8pt}}
+\newcommand{\gridend}{\par\endgroup\vspace{5pt}}

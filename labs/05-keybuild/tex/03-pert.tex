@@ -1,0 +1,59 @@
+\documentclass[12pt,a4paper]{article}
+\newif\ifclassic
+\classictrue
+\input{style.tex}
+\definecolor{accent}{HTML}{000000}
+\definecolor{pale}{HTML}{F4F4F4}
+\definecolor{linecolor}{HTML}{999999}
+\definecolor{bar}{HTML}{EEEEEE}
+\begin{document}
+\input{title.tex}
+\rmfamily\rightskip=0pt plus 2.7em\fontsize{12.5}{15.5}\selectfont
+\pageheading{Оценка проекта методом PERT}{KEYBUILD · Расчёт трудоёмкости и~стоимости по~трём сценариям}
+\partheading{1. Задача и~исходные условия}
+\bodytext{Требуется оценить, как неопределённость при разработке прототипа влияет на~срок и~стоимость работ. После регистрации и~входа покупатель выбирает готовую механическую клавиатуру или собирает свою. В~конструкторе он задаёт формат 60\%, 80\% или 100\%, выбирает переключатели и~кейкапы, видит итоговую цену и~отправляет заявку.}
+\bodytext{Один исполнитель совмещает управление проектом, разработку и~проверку. Срок по~уставу~— четыре недели. При пятидневной неделе и~шестичасовом рабочем дне доступно 4 × 5 × 6 = 120 ч.}
+\bodytext{Расчётная ставка составляет 2~000 руб./ч. Работа ведётся локально. Платёжная система, доставка и~закупка комплектующих исключены.}
+\partheading{2. Три оценки времени}
+\bodytext{Для~каждого этапа заданы оптимистичная оценка O, наиболее вероятная M и~пессимистичная P. Величина M взята из~сметы работ. Границы O и~P отражают возможное изменение объёма доработок.}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.38\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Этап} & \theadcell{Оптимистичный ход работ} & \theadcell{Пессимистичный ход работ} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Проектирование} & Макеты согласованы сразу, данные готовы к~загрузке. & Требуются повторный показ и~изменение схемы данных. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Витрина} & Подходят стандартные формы регистрации и~входа. & После входа нужно восстанавливать выбранную модель. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Конструктор} & Все наборы подходят к~каждому формату. & Для~части кейкапов нужны дополнительные правила совместимости. \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Приёмка} & Все четыре сценария проходят с~первого раза. & Заявка содержит старую цену. Нужны исправление и~повтор всех проверок. \\[3pt]\hline
+\end{tabular}\gridend
+\partheading{3. Метод расчёта}
+\bodytext{Каждый этап выполняет один человек. Ожидаемые трудозатраты в~часах вычисляются по~формуле \textbf{E = (O + 4 × M + P) / 6}. Наиболее вероятной оценке присвоен вес 4, двум крайним~— по~1.}
+\bodytext{Для~конструктора E = (22 + 4 × 28 + 40) / 6 = \textbf{29 ч}. Стоимость этапа по~этой оценке составляет 29 × 2~000 = \textbf{58~000 руб.}}
+\newpage
+\rmfamily\rightskip=0pt plus 2.7em\fontsize{12.3}{15.5}\selectfont
+\pageheading{Сравнение сценариев}{KEYBUILD · Проверка четырёхнедельного срока}
+\partheading{4. Ожидаемые затраты по~этапам}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.16\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.21\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Этап} & \theadcell{O, ч} & \theadcell{M, ч} & \theadcell{P, ч} & \theadcell{E, ч} & \theadcell{Оценка, руб.} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Проектирование} & 18 & 24 & 33 & 24,5 & 49~000 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Витрина} & 20 & 26 & 35 & 26,5 & 53~000 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Конструктор} & 22 & 28 & 40 & 29 & 58~000 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Приёмка} & 20 & 26 & 35 & 26,5 & 53~000 \\[3pt]\hline
+\rowcolor{pale} \textbf{Итого} & \textbf{80} & \textbf{104} & \textbf{143} & \textbf{106,5} & \textbf{213~000} \\[3pt]\hline
+\end{tabular}\gridend
+\bodytext{Ожидаемая трудоёмкость равна 24,5 + 26,5 + 29 + 26,5 = 106,5 ч. При ставке 2~000 руб./ч ожидаемая стоимость составляет \textbf{213~000 руб.}}
+\partheading{5. Сопоставление с~доступным временем}
+\gridstart
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.19\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.19\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.21\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Сценарий} & \theadcell{Часы} & \theadcell{Раб. дней¹} & \theadcell{Сумма, руб.} & \theadcell{Остаток², ч} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Оптимистичный} & 80 & 14 & 160~000 & 40 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Базовый} & 104 & 18 & 208~000 & 16 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{По~формуле PERT} & 106,5 & 18 & 213~000 & 13,5 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{Пессимистичный} & 143 & 24 & 286~000 & −23 \\[3pt]\hline
+\end{tabular}\gridend
+\bodytext{¹ Минимум рабочих дней при последовательной загрузке по~6 ч в~день с~округлением вверх. Показ результатов проводится в~конце каждой недели.}
+\bodytext{² Из~фонда в~120 ч вычтена оценка сценария. Отрицательный остаток означает нехватку времени.}
+\partheading{6. Вывод}
+\bodytext{Оценка PERT превышает базовую на~2,5 ч, или 5~000 руб. Наибольший разброс у~конструктора~— от 22 до 40 ч. Проверку совместимости трёх форматов стоит начать при подготовке тестовых данных.}
+\bodytext{По~ожидаемой оценке ни один этап не~превышает 30 ч. Если реализуются все неблагоприятные условия, понадобятся ещё 23 ч, то есть как минимум четыре рабочих дня сверх плана.}
+\bodytext{\textbf{Рекомендуемая оценка по~PERT~— 213~000 руб.} Она уже учитывает возможные доработки. Резерв базовой сметы к~ней повторно не~прибавляется.}
+\end{document}

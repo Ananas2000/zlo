@@ -1,5 +1,9 @@
 # zlo
 
+## Лабораторная работа № 5. Расчёт проекта KEYBUILD
+
+[Четыре варианта расчёта](labs/05-keybuild/README.md) · [Подробная смета в PDF](labs/05-keybuild/01-estimate.pdf) · [Word](labs/05-keybuild/01-estimate.docx) · [Excel с формулами](labs/05-keybuild/KEYBUILD.xlsx) · [Лекции и образцы](labs/05-keybuild/sources.md)
+
 ## Устав проекта KEYBUILD
 
 Интернет-магазин кастомных клавиатур с онлайн-конструктором. [Четыре варианта с титульными листами и ссылки на образцы](charters/keybuild/README.md).

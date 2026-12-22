@@ -1,0 +1,32 @@
+\documentclass[12pt,a4paper]{article}
+\newif\ifclassic
+\classicfalse
+\input{style.tex}
+\definecolor{accent}{HTML}{000000}
+\definecolor{pale}{HTML}{F4F4F4}
+\definecolor{linecolor}{HTML}{999999}
+\definecolor{bar}{HTML}{000000}
+\begin{document}
+\input{title.tex}
+\sffamily\raggedright\fontsize{11.8}{15.5}\selectfont
+\pageheading{Расчёт проекта KEYBUILD}{Сводная смета разработки интернет-магазина с~конструктором клавиатур}
+\partheading{Состав проекта}
+\bodytext{Результат~— локальный прототип с~каталогом готовых клавиатур, регистрацией и~входом. Покупатель выбирает формат 60\%, 80\% или 100\%, переключатели и~кейкапы, видит цену комплекта и~отправляет заявку. Оплата, изготовление и~доставка исключены.}
+\partheading{Расчётный период и~ставка}
+\bodytext{Один исполнитель работает четыре недели по~пять дней. На~проект отведено шесть часов в~день, всего 120 ч. Учебная ставка~— 2~000 руб./ч. Компьютер и~бесплатное ПО доступны, аренда сервера не~требуется.}
+\partheading{Расчёт по~неделям}
+\gridstart
+\begin{tabular}{>{\raggedleft\arraybackslash}p{\dimexpr0.1\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.46\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.16\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.1\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.18\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Нед.} & \theadcell{Работы} & \theadcell{Часы задач} & \theadcell{Всего} & \theadcell{Сумма, руб.} \\[3pt]\hline
+ \cellcolor{pale}\labelcell{1} & Сценарии, макеты, данные, показ & 4+8+10+2 & 24 & 48~000 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{2} & Вход, каталог, проверки, показ & 10+10+4+2 & 26 & 52~000 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{3} & Формат, детали, цена, показ & 10+8+8+2 & 28 & 56~000 \\[3pt]\hline
+ \cellcolor{pale}\labelcell{4} & Заявка, тесты, передача, приёмка & 10+8+6+2 & 26 & 52~000 \\[3pt]\hline
+\rowcolor{pale} \textbf{} & \textbf{Итого} & \textbf{План} & \textbf{104} & \textbf{208~000} \\[3pt]\hline
+\end{tabular}\gridend
+\partheading{Бюджет и~срок}
+\bodytext{Базовая стоимость равна 104 × 2~000 = \textbf{208~000 руб.} На~макет, сохранение сеанса и~проверку совместимости деталей отведено по~2 ч резерва. Ещё 4 ч отведены на~повторную проверку и~исправление сохранения заявки.}
+\bodytext{\textbf{Резерв} = (2 + 2 + 2 + 4) × 2~000 = 20~000 руб. При полном его использовании загрузка по~неделям составит 26, 28, 30 и~30 ч при лимите 30 ч.}
+\partheading{Вывод}
+\bodytext{Прототип можно подготовить за четыре недели. Предельная сумма~— \textbf{228~000~руб.} При сдаче проверяются выбор готовой модели и~три сборки. Во всех трёх заявках состав и~стоимость должны совпасть с~данными конструктора.}
+\end{document}
