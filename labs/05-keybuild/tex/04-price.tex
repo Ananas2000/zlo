@@ -9,56 +9,52 @@
 \begin{document}
 \input{title.tex}
 \rmfamily\raggedright\fontsize{12}{15}\selectfont
-\pageheading{Себестоимость и~цена проекта}{KEYBUILD · Расчёт со стороны исполнителя и~заказчика}
+\pageheading{Себестоимость и~цена проекта}{KEYBUILD · Затраты исполнителя и~расчёты с~заказчиком}
 \partheading{1. Предмет расчёта}
-\bodytext{Цель работы~— сопоставить затраты исполнителя с~суммой, которую заплатит заказчик за разработку прототипа интернет-магазина. После регистрации и~входа покупатель выбирает готовую механическую клавиатуру или собирает свою. В~конструкторе он задаёт формат 60\%, 80\% или 100\%, выбирает переключатели и~кейкапы, видит итоговую цену и~отправляет заявку.}
-\bodytext{Прототип работает локально на~тестовых данных. Компьютер уже есть, инструменты бесплатны. Приём платежей, закупка деталей, сборка и~доставка в~проект не~входят.}
-\partheading{2. Исходные данные}
-\bodytext{Один исполнитель совмещает управление проектом, разработку и~проверку. Срок по~уставу~— четыре недели. При пятидневной неделе и~шестичасовом рабочем дне доступно 4 × 5 × 6 = 120 ч.}
+\bodytext{Рассчитывается цена локального прототипа магазина клавиатур. Покупатель выбирает готовую модель или собирает свою из~совместимых деталей и~отправляет заявку. Оплата заказа, производство и~доставка исключены.}
+\bodytext{Один исполнитель совмещает анализ, разработку, проверку и~управление. Устав отводит четыре недели до приёмки. При пятидневной неделе и~восьмичасовом дне доступно 4 × 5 × 8 = 160 ч.}
+\partheading{2. Себестоимость часа}
 \gridstart
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.3\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.45\linewidth-2\tabcolsep\relax}}
-\rowcolor{bar} \theadcell{Показатель} & \theadcell{Значение} & \theadcell{Основание} \\[3pt]\hline
- \cellcolor{pale}\labelcell{Внутренние затраты} & 180~000 руб. & Условные затраты на~исполнителя и~рабочее место за четыре недели. \\[3pt]\hline
- \cellcolor{pale}\labelcell{Себестоимость часа} & 1~500 руб./ч & 180~000 руб. / 120 ч доступного рабочего времени. \\[3pt]\hline
- \cellcolor{pale}\labelcell{Цена часа} & 2~000 руб./ч & Пример почасового расчёта разработки сайта в~Skillbox Media. \\[3pt]\hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.3\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.47\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Статья} & \theadcell{Величина} & \theadcell{Основание} \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Труд исполнителя} & 1~200 руб./ч & Оценка часа работы при совмещении ролей. \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Накладные расходы} & 300 руб./ч & Доля затрат на~рабочее место, связь и~оборудование. \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Себестоимость} & 1~500 руб./ч & Сумма трудовых и~накладных затрат. \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Расчётная ставка} & 2~000 руб./ч & Ориентир из~примера Skillbox Media. \\[2pt]\hline
 \end{tabular}\gridend
-\bodytext{Часовая себестоимость включает труд и~распределённые накладные расходы. На~KEYBUILD относятся только занятые часы. В~остальное время исполнитель может работать над другими заказами.}
-\partheading{3. Расчёт по~этапам}
-\gridstart
-\begin{tabular}{>{\raggedleft\arraybackslash}p{\dimexpr0.09\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.1\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.2\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.19\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.2\linewidth-2\tabcolsep\relax}}
-\rowcolor{bar} \theadcell{Нед.} & \theadcell{Этап} & \theadcell{Часы} & \theadcell{Затраты, руб.} & \theadcell{Цена, руб.} & \theadcell{Разница, руб.} \\[3pt]\hline
- \cellcolor{pale}\labelcell{1} & Проектирование & 24 & 36~000 & 48~000 & 12~000 \\[3pt]\hline
- \cellcolor{pale}\labelcell{2} & Витрина & 26 & 39~000 & 52~000 & 13~000 \\[3pt]\hline
- \cellcolor{pale}\labelcell{3} & Конструктор & 28 & 42~000 & 56~000 & 14~000 \\[3pt]\hline
- \cellcolor{pale}\labelcell{4} & Приёмка & 26 & 39~000 & 52~000 & 13~000 \\[3pt]\hline
-\rowcolor{pale} \textbf{} & \textbf{Итого} & \textbf{104} & \textbf{156~000} & \textbf{208~000} & \textbf{52~000} \\[3pt]\hline
-\end{tabular}\gridend
-\bodytext{На~разработку конструктора приходится 28 ч. Затраты равны 28 × 1~500 = 42~000 руб., цена для~заказчика~— 28 × 2~000 = 56~000 руб. Разница составляет 14~000 руб.}
+\bodytext{Расходы на~труд и~рабочее место приняты для~учебного расчёта. Отдельная плата за сервер и~лицензии не~требуется. Время управления учтено в~работах.}
+\partheading{3. Объём и~резервы}
+\bodytext{Суммарная оценка 20 работ~— 112 ч. На~согласования заложено 15\% от базовых часов. Решения принимает один представитель заказчика. Ещё 10\% от той же базы оставлено на~уточнение совместимости деталей и~правил пересчёта цены.}
+\bodytext{До приёмки потребуется 112 + 16,8 + 11,2 = 140 ч. Недельная загрузка составит 32,5, 35, 37,5 и~35 ч. Для~соблюдения срока требуется доступность до 7,5 ч в~день.}
+\bodytext{На~гарантию в~первые пять рабочих дней после приёмки отведено 4 ч. Разбор обращения займёт 1~ч, исправление и~проверка~— 2~ч, согласование~— 1~ч.}
+\bodytext{\textbf{Полная себестоимость} = 144 × 1~200 + 144 × 300 = \textbf{216~000 руб.} В~расчёте принято полное использование резерва и~гарантии.}
 \newpage
 \rmfamily\raggedright\fontsize{12}{15}\selectfont
-\pageheading{Финансовый результат}{KEYBUILD · Изменение стоимости при доработках}
-\partheading{4. Плановая оценка}
-\bodytext{Продолжительность работ определена по~составу задач. Проектирование занимает 24 ч, витрина~— 26 ч, конструктор~— 28 ч, оформление и~проверка заявки с~передачей прототипа~— 26 ч.}
+\pageheading{Платежи и~финансовый результат}{KEYBUILD · Фиксированная цена каждого этапа}
+\partheading{4. Цена и~налог}
+\bodytext{Рассмотрен учебный пример, в~котором самозанятый исполнитель работает с~организацией. Налог на~профессиональный доход (НПД) составляет 6\% от выручки при исчерпанном вычете. Премии и~скидки не~предусмотрены.}
 \gridstart
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.26\linewidth-2\tabcolsep\relax}}
-\rowcolor{bar} \theadcell{Показатель} & \theadcell{Расчёт} & \theadcell{Результат} \\[3pt]\hline
- \cellcolor{pale}\labelcell{Себестоимость проекта} & 104 × 1~500 & 156~000 руб. \\[3pt]\hline
- \cellcolor{pale}\labelcell{Цена для~заказчика} & 104 × 2~000 & 208~000 руб. \\[3pt]\hline
- \cellcolor{pale}\labelcell{Расчётная прибыль} & 208~000 − 156~000 & 52~000 руб. \\[3pt]\hline
- \cellcolor{pale}\labelcell{Рентабельность продаж} & 52~000 / 208~000 × 100\% & 25\% \\[3pt]\hline
- \cellcolor{pale}\labelcell{Наценка на~затраты} & 52~000 / 156~000 × 100\% & 33,33\% \\[3pt]\hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.21\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.2\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.21\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Этап} & \theadcell{Часы} & \theadcell{Затраты, руб.} & \theadcell{Цена, руб.} & \theadcell{НПД, руб.} \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Проектирование} & 32,5 & 48~750 & 65~000 & 3~900 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Витрина} & 35 & 52~500 & 70~000 & 4~200 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Конструктор} & 37,5 & 56~250 & 75~000 & 4~500 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Приёмка} & 35 & 52~500 & 70~000 & 4~200 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Гарантия} & 4 & 6~000 & 8~000 & 480 \\[2pt]\hline
+\rowcolor{pale} \textbf{Итого} & \textbf{144} & \textbf{216~000} & \textbf{288~000} & \textbf{17~280} \\[2pt]\hline
 \end{tabular}\gridend
-\bodytext{Рентабельность продаж показывает долю прибыли в~цене, наценка рассчитывается от затрат. Все суммы приведены без учёта налогов.}
-\partheading{5. Условия оплаты}
-\bodytext{Резерв в~10 ч включает по~2 ч на~макет, вход и~совместимость комплектующих и~4 ч на~исправление заявки. При полной загрузке с~резервом требуются 114 ч из~120 доступных.}
+\bodytext{Цена гарантии включена в~последний платёж. После проверки этапов заказчик перечислит 65~000, 70~000, 75~000 и~78~000 руб. Налог уплачивает исполнитель из~выручки.}
+\partheading{5. Сравнение условий оплаты}
 \gridstart
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.35\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.18\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.18\linewidth-2\tabcolsep\relax}}
-\rowcolor{bar} \theadcell{Вариант} & \theadcell{Часы} & \theadcell{Затраты, руб.} & \theadcell{Цена, руб.} & \theadcell{Прибыль, руб.} \\[3pt]\hline
- \cellcolor{pale}\labelcell{План без доработок} & 104 & 156~000 & 208~000 & 52~000 \\[3pt]\hline
- \cellcolor{pale}\labelcell{Оплата всех часов} & 114 & 171~000 & 228~000 & 57~000 \\[3pt]\hline
- \cellcolor{pale}\labelcell{Фиксированная цена} & 114 & 171~000 & 208~000 & 37~000 \\[3pt]\hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.35\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.18\linewidth-2\tabcolsep\relax}}
+\rowcolor{bar} \theadcell{Модель} & \theadcell{Часы} & \theadcell{Цена, руб.} & \theadcell{НПД, руб.} & \theadcell{Итог, руб.} \\[2pt]\hline
+ \cellcolor{pale}\labelcell{По~часам без резерва} & 116 & 232~000 & 13~920 & 44~080 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{По~часам с~резервом} & 144 & 288~000 & 17~280 & 54~720 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Фиксированная цена} & 144 & 288~000 & 17~280 & 54~720 \\[2pt]\hline
+ \cellcolor{pale}\labelcell{Фиксированная цена} & 116 & 288~000 & 17~280 & 96~720 \\[2pt]\hline
 \end{tabular}\gridend
+\bodytext{Итог равен цене за вычетом налога и~затрат на~фактические часы. В~каждом случае учтены 4 ч гарантии.}
 \partheading{6. Вывод}
-\bodytext{При фиксированной цене дополнительные 10 ч снижают прибыль исполнителя на~15~000 руб. При почасовой оплате бюджет заказчика увеличивается на~20~000 руб.}
-\bodytext{Для~прототипа предложена почасовая оплата с~согласованием доработок. \textbf{Базовая цена~— 208~000 руб., предел расходов~— 228~000 руб.} Срок выполнения составляет четыре недели.}
+\bodytext{При полном использовании резерва останется 288~000 − 216~000 − 17~280 = \textbf{54~720 руб.}, или 19\% выручки. Из~этой суммы уже вычтена оценка труда самого исполнителя.}
+\bodytext{При фиксированной цене этапов заказчик заранее знает сумму платежей. Дополнительные функции согласуются отдельно. Если доработки не~потребуются, исполнитель сэкономит 28 × 1~500 = 42~000 руб.}
 \end{document}
